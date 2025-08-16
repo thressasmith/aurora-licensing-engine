@@ -1,0 +1,80 @@
+{
+  "expert_id": "MC-2024-001",
+  "name": "Sarah Chen",
+  "title": "Senior Marketing Strategy Consultant",
+  "years_experience": 12,
+  "specializations": [
+    "Digital Marketing Strategy",
+    "Brand Development",
+    "Content Marketing",
+    "Social Media Marketing",
+    "Marketing Analytics",
+    "Customer Experience Design",
+    "Growth Marketing",
+    "B2B Marketing"
+  ],
+  "industry_experience": [
+    "Technology",
+    "Healthcare",
+    "Financial Services",
+    "E-commerce",
+    "Professional Services",
+    "Manufacturing"
+  ],
+  "certifications": [
+    "Google Ads Certified",
+    "HubSpot Marketing Certified",
+    "Facebook Blueprint Certified",
+    "Google Analytics Individual Qualification",
+    "Content Marketing Institute Certification"
+  ],
+  "methodologies": {
+    "strategic_framework": "RACE (Reach, Act, Convert, Engage)",
+    "content_strategy": "Hub and Spoke Model",
+    "customer_journey": "5-Stage Funnel Optimization",
+    "measurement": "ROI-Focused KPI Framework"
+  },
+  "success_metrics": {
+    "average_client_roi": "340%",
+    "client_retention_rate": "87%",
+    "campaign_success_rate": "92%",
+    "average_lead_generation_increase": "156%"
+  },
+  "content_topics": [
+    "Marketing Strategy Development",
+    "Digital Transformation in Marketing",
+    "Customer Segmentation and Targeting",
+    "Marketing Automation Implementation",
+    "Data-Driven Decision Making",
+    "Brand Positioning and Messaging",
+    "Social Media Strategy",
+    "Content Marketing ROI",
+    "Marketing Technology Stack",
+    "Customer Journey Optimization"
+  ],
+  "writing_style": {
+    "tone": "Professional yet approachable",
+    "complexity": "Intermediate to advanced",
+    "examples": "Real-world case studies and data",
+    "actionable": "Step-by-step implementation guides"
+  },
+  "target_audience": {
+    "primary": "Marketing managers and directors",
+    "secondary": "Small business owners and entrepreneurs",
+    "tertiary": "Marketing students and professionals",
+    "experience_level": "Beginner to advanced"
+  },
+  "content_preferences": {
+    "format": "Comprehensive guides with actionable insights",
+    "length": "2,000 - 5,000 words per piece",
+    "structure": "Problem-solution-action framework",
+    "visual_elements": "Charts, graphs, and infographics"
+  },
+  "unique_perspectives": [
+    "Data-driven marketing decisions",
+    "Customer-centric approach",
+    "Integration of traditional and digital channels",
+    "Focus on measurable results",
+    "Adaptation to market changes"
+  ]
+}

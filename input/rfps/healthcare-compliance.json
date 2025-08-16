@@ -1,0 +1,67 @@
+{
+  "rfp_id": "HC-2024-001",
+  "title": "Healthcare Compliance Training Manual",
+  "client": "MetroHealth Systems",
+  "industry": "Healthcare",
+  "deadline": "2024-06-30",
+  "budget_range": "$15,000 - $25,000",
+  "word_count_target": "25,000 - 35,000",
+  "target_audience": {
+    "primary": "Healthcare administrators and compliance officers",
+    "secondary": "Medical staff and support personnel",
+    "experience_level": "Intermediate to advanced"
+  },
+  "compliance_areas": [
+    "HIPAA (Health Insurance Portability and Accountability Act)",
+    "HITECH Act compliance",
+    "Medicare/Medicaid regulations",
+    "Joint Commission standards",
+    "State-specific healthcare laws",
+    "Data security and privacy",
+    "Electronic health records management",
+    "Patient rights and consent"
+  ],
+  "content_requirements": {
+    "format": "Comprehensive training manual with case studies",
+    "chapters": [
+      "Regulatory Framework Overview",
+      "HIPAA Compliance Essentials",
+      "Data Security Best Practices",
+      "Patient Privacy Protection",
+      "Audit and Monitoring Procedures",
+      "Incident Response and Breach Notification",
+      "Training and Education Programs",
+      "Compliance Assessment Tools"
+    ],
+    "must_include": [
+      "Real-world compliance scenarios",
+      "Step-by-step implementation guides",
+      "Checklists and templates",
+      "Assessment quizzes",
+      "Resource references"
+    ]
+  },
+  "technical_requirements": {
+    "output_formats": ["PDF", "Word", "HTML"],
+    "accessibility": "WCAG 2.1 AA compliant",
+    "interactive_elements": "Clickable table of contents, embedded forms"
+  },
+  "quality_standards": {
+    "accuracy": "Must be reviewed by legal compliance experts",
+    "currency": "Include 2024 regulatory updates",
+    "readability": "Flesch-Kincaid grade level 10-12"
+  },
+  "deliverables": [
+    "Complete training manual",
+    "Executive summary",
+    "Implementation timeline",
+    "Training schedule template",
+    "Compliance checklist"
+  ],
+  "success_criteria": [
+    "Comprehensive coverage of all compliance areas",
+    "Clear, actionable guidance for implementation",
+    "Engaging and accessible content for target audience",
+    "Compliance with current regulatory standards"
+  ]
+}

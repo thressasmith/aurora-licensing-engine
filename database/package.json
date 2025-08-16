@@ -1,0 +1,74 @@
+{
+  "name": "aurora-database",
+  "version": "1.0.0",
+  "description": "Complete PostgreSQL database setup for the Aurora platform with comprehensive monitoring, backup/restore, and connection pooling",
+  "main": "config/database.js",
+  "scripts": {
+    "migrate": "node migrate.js",
+    "migrate:seed": "node migrate.js --seed",
+    "backup": "./scripts/backup.sh",
+    "restore": "./scripts/restore.sh",
+    "health": "node -e \"require('./config/database').healthCheck().then(console.log)\"",
+    "stats": "node -e \"console.log(require('./config/database').getPoolStats())\"",
+    "test:connection": "node -e \"require('./config/database').pool.query('SELECT NOW()').then(r => console.log('Connection successful:', r.rows[0])).catch(console.error)\"",
+    "setup:dev": "npm run migrate && npm run migrate:seed",
+    "setup:prod": "npm run migrate",
+    "reset": "dropdb aurora && createdb aurora && npm run setup:dev",
+    "backup:list": "./scripts/backup.sh --stats-only",
+    "backup:cleanup": "./scripts/backup.sh --cleanup-only",
+    "restore:list": "./scripts/restore.sh --list"
+  },
+  "keywords": [
+    "postgresql",
+    "database",
+    "aurora",
+    "migrations",
+    "connection-pooling",
+    "backup",
+    "restore",
+    "monitoring",
+    "compliance"
+  ],
+  "author": "Aurora Platform Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0",
+    "postgresql": ">=13.0"
+  },
+  "dependencies": {
+    "pg": "^8.11.3"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.10.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aurora-platform/ai-book-generator.git",
+    "directory": "database"
+  },
+  "bugs": {
+    "url": "https://github.com/aurora-platform/ai-book-generator/issues"
+  },
+  "homepage": "https://github.com/aurora-platform/ai-book-generator#readme",
+  "files": [
+    "migrations/",
+    "scripts/",
+    "config/",
+    "*.sql",
+    "*.js",
+    "*.md"
+  ],
+  "bin": {
+    "aurora-migrate": "./migrate.js"
+  },
+  "config": {
+    "defaults": {
+      "db_host": "localhost",
+      "db_port": 5432,
+      "db_name": "aurora",
+      "db_user": "postgres",
+      "backup_dir": "./backups",
+      "retention_days": 30
+    }
+  }
+}
